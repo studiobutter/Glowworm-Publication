@@ -1,6 +1,6 @@
 # Changelogs
 
-## v0.1.32
+## v0.1.33
 
 I'm still working on something big. A new upcoming feature soon, hopefully by the end of December. No promises. 
 New Feature Disclaimer: New feature uses AI as a tool-assist to code (due to my inability to understand C#) to make this feature come alive. However, Images, UI and other Media assets are human-handmade, Agents were use to speed-up the development as per instructions. All code, assets are reviewed by me before published. (including me writing this patch note). Official assets belongs to HoYoverse. All rights reserved.
