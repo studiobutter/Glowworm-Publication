@@ -1,5 +1,14 @@
 # Changelogs
 
+## v0.1.32
+
+I'm still working on something big. A new upcoming feature soon, hopefully by the end of December. No promises. 
+New Feature Disclaimer: New feature uses AI as a tool-assist to code (due to my inability to understand C#) to make this feature come alive. However, Images, UI and other Media assets are human-handmade, Agents were use to speed-up the development as per instructions. All code, assets are reviewed by me before published. (including me writing this patch note). Official assets belongs to HoYoverse. All rights reserved.
+
+Anyway, This is a minor patch that I should have notice when there were metadata changes. However, this patch should fix it.
+
+- Minor patch: Changes to ZZZ Metadata endpoint.
+
 ## v0.1.31 - Ruins
 
 This version introduce an announcement banner for app announcement. This is our way to communicate to users what's new and what's need your attention.
